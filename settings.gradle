@@ -1,14 +1,12 @@
 pluginManagement {
     repositories {
-        maven { url "https://maven.fabricmc.net/" }
-        maven { url "https://maven.architectury.dev/" }
-        maven { url "https://maven.neoforged.net/" }
+        maven { url 'https://maven.fabricmc.net/' }
+        mavenCentral()
         gradlePluginPortal()
     }
 }
 
-include("common")
-include("fabric")
-include("neoforge")
-
-rootProject.name = "FullStackWatchdog"
+rootProject.name = 'FullStackWatchdog'
+include('common', 'fabric')
+// NeoForge sources are retained. Its Architectury build has not been migrated to 26.4.
+// include('neoforge')
